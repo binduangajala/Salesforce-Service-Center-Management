@@ -1,0 +1,19 @@
+<template>
+    <lightning-card title="VoltCare Recent Service Cases" icon-name="standard:case">
+        <div class="slds-p-around_medium">
+            <template if:true={cases.data}>
+                <template for:each={cases.data} for:item="item">
+                    <div key={item.Id} class="slds-box slds-m-bottom_small">
+                        <p><strong>Case Number:</strong> {item.CaseNumber}</p>
+                        <p><strong>Subject:</strong> {item.Subject}</p>
+                        <p><strong>Status:</strong> {item.Status}</p>
+                        <p><strong>Priority:</strong> {item.Priority}</p>
+                    </div>
+                </template>
+            </template>
+            <template if:true={cases.error}>
+                <p>Unable to load service cases.</p>
+            </template>
+        </div>
+    </lightning-card>
+</template>

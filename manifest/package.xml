@@ -9,8 +9,17 @@
         <name>Flow</name>
     </types>
     <types>
-        <members>Case.*</members>
-        <name>CustomField</name>
+        <members>*</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
+        <members>*</members>
+        <name>LightningComponentBundle</name>
+    </types>
+    <types>
+        <members>*</members>
+        <name>FlexiPage</name>
     </types>
     <version>68.0</version>
 </Package>
+
