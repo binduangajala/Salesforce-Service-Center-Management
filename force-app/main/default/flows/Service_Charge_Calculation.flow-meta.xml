@@ -138,6 +138,28 @@
         <connector>
             <targetReference>Check_Warranty_Type</targetReference>
         </connector>
+        <filterLogic>or</filterLogic>
+        <filters>
+            <field>Warranty_Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Under Warranty</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Warranty_Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Out of Warranty</stringValue>
+            </value>
+        </filters>
+        <filters>
+            <field>Warranty_Status__c</field>
+            <operator>EqualTo</operator>
+            <value>
+                <stringValue>Expired</stringValue>
+            </value>
+        </filters>
         <object>Case</object>
         <recordTriggerType>CreateAndUpdate</recordTriggerType>
         <triggerType>RecordBeforeSave</triggerType>

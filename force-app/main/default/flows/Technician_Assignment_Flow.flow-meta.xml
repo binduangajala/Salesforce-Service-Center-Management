@@ -8,7 +8,7 @@
         <locationX>0</locationX>
         <locationY>0</locationY>
         <assignmentItems>
-            <assignToReference>$Record.Origin</assignToReference>
+            <assignToReference>$Record.OwnerId</assignToReference>
             <operator>Assign</operator>
             <value>
                 <elementReference>Technician_Record_ID.Id</elementReference>
@@ -102,16 +102,14 @@
             </value>
         </filters>
         <filters>
-            <field>Skills__c</field>
-            <operator>Contains</operator>
+            <field>Technician_Skill__c</field>
+            <operator>EqualTo</operator>
             <value>
                 <elementReference>$Record.Electrical_Mechanical_Electronics_Genera__c</elementReference>
             </value>
         </filters>
-        <getFirstRecordOnly>true</getFirstRecordOnly>
+        <getFirstRecordOnly>false</getFirstRecordOnly>
         <object>Technician__c</object>
-        <sortField>Workload__c</sortField>
-        <sortOrder>Asc</sortOrder>
         <storeOutputAutomatically>true</storeOutputAutomatically>
     </recordLookups>
     <start>
@@ -132,5 +130,5 @@
         <recordTriggerType>CreateAndUpdate</recordTriggerType>
         <triggerType>RecordAfterSave</triggerType>
     </start>
-    <status>InvalidDraft</status>
+    <status>Active</status>
 </Flow>
